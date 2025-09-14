@@ -124,7 +124,3 @@ Make sure your `llama_backend.py` uses the `ollama` Python client to stream toke
     ```
 - Streaming not working:
   - Ensure you’re on Streamlit 1.36+ and your backend yields token chunks.
-
-## License
-
-MIT
