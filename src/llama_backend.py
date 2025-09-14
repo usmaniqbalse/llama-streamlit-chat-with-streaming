@@ -4,6 +4,7 @@ import ollama
 Message = t.TypedDict("Message", {"role": str, "content": str})
 Options = dict[str, t.Any]
 
+# List of available local models from Ollama
 def list_models() -> list[str]:
     """
     Return a sorted list of available local models from Ollama.
