@@ -9,6 +9,8 @@ A minimal Streamlit chat UI that talks to a lightweight local Llama model (e.g.,
 - Model selection, temperature, and system prompt controls
 - Clear chat and session persistence
 
+<img src="assets/chat.png" alt="Chatbot " />
+
 ## Prerequisites
 
 - Windows 10/11
