@@ -1,0 +1,11 @@
+# Core app
+streamlit~=1.36
+
+# Local LLM via Ollama (Python client)
+ollama~=0.3.0
+
+transformers
+torch
+langchain
+numpy
+pandas

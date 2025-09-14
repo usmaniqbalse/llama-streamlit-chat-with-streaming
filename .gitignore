@@ -1,0 +1,106 @@
+# ─────────────────────────────────────────────────────────────
+# Root-level .gitignore for a Python + Streamlit project
+# Repo layout: requirements.txt, src/ (Streamlit app + backend)
+# ─────────────────────────────────────────────────────────────
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor/IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# General caches & temp
+**/.cache/
+.cache/
+.tmp/
+tmp/
+temp/
+
+# Logs
+*.log
+
+# ─────────────────────────────────────────────────────────────
+# Environment files (keep examples tracked)
+# ─────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─────────────────────────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────────────────────────
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter (if any notebooks are added)
+.ipynb_checkpoints/
+
+# pyenv / local tool markers
+.python-version
+
+# ─────────────────────────────────────────────────────────────
+# Streamlit
+# ─────────────────────────────────────────────────────────────
+# Keep the directory but ignore secrets/credentials; allow config to be committed if desired
+.streamlit/
+!.streamlit/
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+!.streamlit/config.toml
+
+# Streamlit generated files
+.streamlit/cache/
+.streamlit/state/
+
+# ─────────────────────────────────────────────────────────────
+# LLM / model caches (local copies should not be committed)
+# ─────────────────────────────────────────────────────────────
+# Common local folders people use
+models/
+weights/
+checkpoints/
+outputs/
+cache/
+
+# Hugging Face / transformers (if colocated within repo)
+.huggingface/
+hf_cache/
+.cache/huggingface/
+
+# Torch caches (occasionally appear in repo root)
+.cache/torch/
+
+# ─────────────────────────────────────────────────────────────
+# Misc
+# ─────────────────────────────────────────────────────────────
+# Node leftovers (in case someone experiments with UI tooling)
+node_modules/
